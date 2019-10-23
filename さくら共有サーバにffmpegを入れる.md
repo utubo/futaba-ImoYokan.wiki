@@ -25,12 +25,6 @@ git clone https://github.com/FFmpeg/FFmpeg.git
 cd FFmpeg
 mkdir ~/tmp/ffmpeg
 export TMPDIR=~/tmp/ffmpeg
-<!--
-# `${HOME}/local/lib`にインストールしたx264を使う設定
-export PKG_CONFIG_PATH="${HOME}/local/lib/pkgconfig"
-export FFMPEG_CFLAGS="$FFMPEG_CFLAGS -I${HOME}/local/include"
-export FFMPEG_LDFLAGS="$FFMPEG_LDFLAGS -L${HOME}/local/lib"
--->
 # ↓ 5分くらいかかる(gccが古いって警告でるから見直したほうがいいかも…)
 ./configure --disable-doc --disable-debug --enable-small --disable-x86asm \
   --prefix=$HOME/local
@@ -44,7 +38,12 @@ install ffprobe ~/bin/
 自分はほっといてるけど  
 
 <!--
-x264を入れる場合のオプション
+x264を入れる場合のコマンド
+# `${HOME}/local/lib`にインストールしたx264を使う設定
+export PKG_CONFIG_PATH="${HOME}/local/lib/pkgconfig"
+export FFMPEG_CFLAGS="$FFMPEG_CFLAGS -I${HOME}/local/include"
+export FFMPEG_LDFLAGS="$FFMPEG_LDFLAGS -L${HOME}/local/lib"
+./configureにつけるオプション
   --enable-gpl \
   --enable-libx264 \
   --enable-nonfree \
