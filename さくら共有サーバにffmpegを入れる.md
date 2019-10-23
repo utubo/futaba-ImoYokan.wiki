@@ -13,3 +13,6 @@ gmake -j16 all
 install ffmpeg ~/bin/
 install ffprobe ~/bin/
 ```
+
+インストール後は```~/tmp/ffmpeg```は削除しちゃっていいかも
+自分はほっといてるけど
