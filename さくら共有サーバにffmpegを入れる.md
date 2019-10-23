@@ -13,8 +13,7 @@ cd FFmpeg
 mkdir ~/tmp/ffmpeg
 export TMPDIR=~/tmp/ffmpeg
 # ↓ 5分くらいかかる(gccが古いって警告でるから見直したほうがいいかも…)
-./configure --disable-doc --disable-debug --enable-small --disable-x86asm \
-  --prefix=$HOME/local
+./configure --disable-doc --disable-debug --enable-small --disable-x86asm --prefix=$HOME/local
 # ↓ 15分くらいかかる
 gmake -j16 all
 # ↓即完了
