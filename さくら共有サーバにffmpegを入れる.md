@@ -1,5 +1,6 @@
-こんな感じでいけました
+こんな感じでいけました(gitインストール済みの前提)
 ```sh
+mkdir ~/local/src/
 cd ~/local/src/
 git clone https://github.com/FFmpeg/FFmpeg.git
 cd FFmpeg
