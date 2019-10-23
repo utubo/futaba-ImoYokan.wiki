@@ -1,25 +1,9 @@
 こんな感じでいけました
 - gitインストール済みの前提
 - mp4のサムネが取れない…
-### 準備
-```sh
-mkdir ~/local/src/
-```
-<!--
-### x264を入れる
-```sh
-cd ~/local/src/
-git clone git://git.videolan.org/x264.git
-cd x264/
-bash ./configure --enable-static --enable-shared --disable-opencl --disable-asm --prefix=$HOME/local
-gmake
-gmake install
-```
-- x264のconfigureの1行目が`#/bin/bash`でさくらの設定と違うので`bash`コマンドで実行してあげる
--->
-
 ### FFmpegを入れる
 ```sh
+mkdir ~/local/src/
 cd ~/local/src/
 git clone https://github.com/FFmpeg/FFmpeg.git
 cd FFmpeg
@@ -37,7 +21,21 @@ install ffprobe ~/bin/
 - インストール後は`~/tmp/ffmpeg`は削除しちゃっていいかも  
 自分はほっといてるけど  
 
+
 <!--
+x264を入れてみたときの手順
+### x264を入れる
+```sh
+mkdir ~/local/src/
+cd ~/local/src/
+git clone git://git.videolan.org/x264.git
+cd x264/
+bash ./configure --enable-static --enable-shared --disable-opencl --disable-asm --prefix=$HOME/local
+gmake
+gmake install
+```
+- x264のconfigureの1行目が`#/bin/bash`でさくらの設定と違うので`bash`コマンドで実行してあげる
+
 x264を入れる場合のコマンド
 # `${HOME}/local/lib`にインストールしたx264を使う設定
 export PKG_CONFIG_PATH="${HOME}/local/lib/pkgconfig"
