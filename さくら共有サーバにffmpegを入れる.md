@@ -16,7 +16,7 @@ export TMPDIR=~/tmp/ffmpeg
 ./configure --disable-doc --disable-debug --enable-small --disable-x86asm --prefix=$HOME/local
 # ↓ 15分くらいかかる
 gmake -j16 all
-# ↓即完了
+# ↓即完了(`~/bin/`でも`~/local/bin`でも自分の環境にあわせて)
 install ffmpeg ~/bin/
 install ffprobe ~/bin/
 ```
