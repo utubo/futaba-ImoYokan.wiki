@@ -5,7 +5,8 @@
 - gccが古いのでmp4のサムネが取れない…気合でバージョンアップする必要あり
 
 ## 手順
-```sh
+zshです
+```bash
 mkdir ~/local/src/
 cd ~/local/src/
 git clone https://github.com/FFmpeg/FFmpeg.git
