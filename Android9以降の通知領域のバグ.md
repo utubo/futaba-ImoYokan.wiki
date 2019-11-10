@@ -1,4 +1,4 @@
-## setProgressBar
+## setProgressは危険
 CustomViewで
 ```xml
 <Linearlayout (省略) orientation="vertical" gravity="bottom">
